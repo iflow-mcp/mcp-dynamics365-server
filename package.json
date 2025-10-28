@@ -1,5 +1,5 @@
 {
-  "name": "dynamics365",
+  "name": "@iflow-mcp/mcp-dynamics365-server",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
